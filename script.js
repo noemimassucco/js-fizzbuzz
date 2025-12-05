@@ -5,7 +5,7 @@
 
 // **Prima di partire a scrivere codice poniamoci qualche domanda:**
 // Come faccio a sapere se un numero è divisibile per?
-// Per il numero 3 o capisco se la somma delle sue cifre è un multiplo , mentre per il numero 5, lo capisco se l'ultima cifra temrina con 0 o con 5.
+// Per il numero 3 o capisco se la somma delle sue cifre è un multiplo , mentre per il numero 5, lo capisco se l'ultima cifra termina con 0 o con 5.
 
 // Abbiamo visto qualcosa di particolare che possiamo usare?
 
