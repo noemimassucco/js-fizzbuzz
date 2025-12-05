@@ -8,6 +8,15 @@
 // Per il numero 3 o capisco se la somma delle sue cifre è un multiplo , mentre per il numero 5, lo capisco se l'ultima cifra termina con 0 o con 5.
 
 // Abbiamo visto qualcosa di particolare che possiamo usare?
+// Si, il ciclo for
+
+
+
+
+
+
+
+
 
 // **Consigli del giorno:**
 // 1. scriviamo sempre prima dei commenti in italiano per capire cosa vogliamo fare
